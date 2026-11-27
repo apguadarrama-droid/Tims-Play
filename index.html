@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#b5122b">
+  <title>Tims Play | Tu ritual, tu reto, tu recompensa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Tims Play inicio">
+      <span class="brand-mark">T</span><span>Tims<span class="brand-play">Play</span></span>
+    </a>
+    <nav>
+      <a href="#retos">Retos</a>
+      <a href="#recompensas">Recompensas</a>
+      <a href="#como-funciona">¿Cómo funciona?</a>
+    </nav>
+    <button class="nav-cta" id="loginBtn">Mi cuenta</button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow">LA EXPERIENCIA DE RECOMPENSAS DE TIM HORTONS</span>
+        <h1>Tu ritual.<br><em>Tu reto.</em><br>Tu recompensa.</h1>
+        <p>Convierte tus visitas favoritas en pequeños desafíos. Participa, suma puntos y desbloquea recompensas a tu ritmo.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#retos">Explorar retos <span>→</span></a>
+          <a class="text-link" href="#como-funciona">Conoce cómo funciona</a>
+        </div>
+        <div class="hero-note"><span class="dot"></span> Una nueva forma de disfrutar tus momentos Tims.</div>
+      </div>
+      <div class="hero-art">
+        <div class="sunburst"></div>
+        <div class="coffee-card">
+          <div class="cup-lid"></div><div class="cup"><span>T</span></div>
+          <div class="cup-shadow"></div>
+        </div>
+        <div class="floating-tag tag-top">✦ RETO ACTIVO</div>
+        <div class="floating-tag tag-bottom">+ 50 PTS <span>★</span></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong id="pointsDisplay">120</strong><span>Mis puntos</span></div>
+      <div><strong id="completedDisplay">1</strong><span>Retos completados</span></div>
+      <div><strong>☕</strong><span>Momentos para disfrutar</span></div>
+    </section>
+
+    <section class="section intro-section" id="como-funciona">
+      <div class="section-heading">
+        <span class="eyebrow red">ASÍ DE FÁCIL</span>
+        <h2>Tu día tiene nuevos <em>retos.</em></h2>
+        <p>Participar es sencillo. Elige una actividad, complétala y acumula puntos para acercarte a tus recompensas.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><div class="step-icon">☕</div><h3>Descubre</h3><p>Encuentra retos pensados para acompañar tus momentos favoritos.</p></article>
+        <article class="step"><span class="step-number">02</span><div class="step-icon">⚡</div><h3>Participa</h3><p>Completa desafíos y lleva el registro de tu progreso.</p></article>
+        <article class="step"><span class="step-number">03</span><div class="step-icon">🎁</div><h3>Disfruta</h3><p>Canjea tus puntos por beneficios y recompensas.</p></article>
+      </div>
+    </section>
+
+    <section class="section challenges-section" id="retos">
+      <div class="section-title-row">
+        <div><span class="eyebrow red">PONTE A PRUEBA</span><h2>Retos para ti</h2><p>Completa actividades y suma puntos a tu cuenta.</p></div>
+        <span class="pill">Temporada de retos</span>
+      </div>
+      <div class="challenge-grid">
+        <article class="challenge-card featured">
+          <div class="challenge-visual visual-coffee"><span class="visual-label">RETO DE LA SEMANA</span><div class="mini-cup">T</div><span class="visual-spark">✦</span></div>
+          <div class="challenge-content"><div class="card-meta"><span>☕ EXPERIENCIA TIMS</span><b>+50 PTS</b></div><h3>Tu pausa favorita</h3><p>Disfruta tu bebida favorita y registra este momento en tu recorrido.</p><button class="btn btn-red challenge-btn" data-id="coffee">Completar reto</button></div>
+        </article>
+        <article class="challenge-card">
+          <div class="challenge-visual visual-social"><span class="visual-label">RETO SOCIAL</span><div class="bubble">¡Comparte<br>el momento!</div><span class="heart">♡</span></div>
+          <div class="challenge-content"><div class="card-meta"><span>✦ COMUNIDAD</span><b>+30 PTS</b></div><h3>Un momento para compartir</h3><p>Comparte tu momento Tims con alguien especial.</p><button class="btn btn-outline challenge-btn" data-id="share">Completar reto</button></div>
+        </article>
+        <article class="challenge-card">
+          <div class="challenge-visual visual-discover"><span class="visual-label">RETO EXPLORADOR</span><div class="big-star">✦</div><span class="discover-text">DESCUBRE<br>ALGO NUEVO</span></div>
+          <div class="challenge-content"><div class="card-meta"><span>⌖ EXPLORACIÓN</span><b>+40 PTS</b></div><h3>Prueba algo diferente</h3><p>Explora una opción nueva de tu menú favorito.</p><button class="btn btn-outline challenge-btn" data-id="discover">Completar reto</button></div>
+        </article>
+      </div>
+      <p class="demo-note">*Demostración académica: los retos y puntos son simulados y no corresponden a una promoción oficial de Tim Hortons.</p>
+    </section>
+
+    <section class="rewards-section" id="recompensas">
+      <div class="rewards-copy"><span class="eyebrow">CADA RETO TE ACERCA</span><h2>Pequeños logros,<br><em>grandes antojos.</em></h2><p>Acumula puntos con tus actividades y descubre qué puedes desbloquear.</p><a class="btn btn-light" href="#catalog">Ver recompensas <span>→</span></a></div>
+      <div class="reward-ticket"><span class="ticket-top">TIMS PLAY REWARDS</span><div class="ticket-icon">🎁</div><strong>Tu próxima<br>recompensa</strong><span class="ticket-points">200 PUNTOS</span><div class="ticket-line"></div><small>Sigue participando para desbloquearla</small></div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-title-row"><div><span class="eyebrow red">CANJEA TUS PUNTOS</span><h2>Recompensas destacadas</h2><p>Tu esfuerzo merece algo delicioso.</p></div></div>
+      <div class="reward-grid" id="rewardGrid">
+        <article class="reward-card"><div class="reward-emoji">🥤</div><h3>Bebida participante</h3><p>Un detalle para tu próxima pausa.</p><div class="reward-bottom"><b>200 pts</b><button class="redeem-btn" data-cost="200" data-name="Bebida participante">Canjear</button></div></article>
+        <article class="reward-card"><div class="reward-emoji">🍩</div><h3>Donut clásico</h3><p>Un antojo para alegrar tu día.</p><div class="reward-bottom"><b>150 pts</b><button class="redeem-btn" data-cost="150" data-name="Donut clásico">Canjear</button></div></article>
+        <article class="reward-card"><div class="reward-emoji">☕</div><h3>Café del día</h3><p>Tu clásico de siempre.</p><div class="reward-bottom"><b>100 pts</b><button class="redeem-btn" data-cost="100" data-name="Café del día">Canjear</button></div></article>
+      </div>
+      <p class="demo-note">*Recompensas ilustrativas para el prototipo; no son canjeables en establecimientos.</p>
+    </section>
+
+    <section class="join-banner">
+      <div><span class="eyebrow">¿LISTO PARA JUGAR?</span><h2>Haz que cada visita<br>cuente.</h2></div>
+      <button class="btn btn-light" id="joinBtn">Comenzar ahora <span>→</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">T</span><span>Tims<span class="brand-play">Play</span></span></a><p>Una propuesta académica de experiencia digital y fidelización.</p><span>© 2026 Tims Play · Proyecto escolar</span></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal">
+    <div class="modal"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><div class="modal-icon">☕</div><span class="eyebrow red">BIENVENIDO A TIMS PLAY</span><h2>Tu experiencia comienza aquí.</h2><p>Este prototipo guarda tus puntos y retos en este navegador. No necesitas crear una cuenta real.</p><button class="btn btn-red" id="modalOk">¡Vamos a jugar!</button></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
